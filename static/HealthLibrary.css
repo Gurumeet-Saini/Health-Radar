@@ -1,0 +1,322 @@
+body {
+    background-size: 100%;
+}
+
+.section1 {
+    height: 650px;
+    background-image: url(/static/images/health_library.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-self: center;
+    padding-top: 210px;
+    box-shadow: rgb(242, 244, 248) 0px 2px 15px 5px, rgb(242, 244, 248) 0px -2px 15px 5px;
+}
+
+.info {
+    max-width: fit-content;
+    box-sizing: border-box;
+}
+
+.pageheading {
+    color: rgb(44, 27, 20);
+    font-size: 130px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 400;
+    text-align: center;
+    margin: 0px;
+}
+
+.tagline {
+    color: rgb(44, 27, 20);
+    font-size: 45px;
+    font-family: cursive;
+    font-weight: 400;
+    text-align: center;
+    margin-top: 10px;
+    padding: 0px 265px;
+}
+
+.section2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    margin-top: 75px;
+}
+
+.topics-info {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.topics {
+    background-color: rgb(228, 245, 254);
+    max-width: fit-content;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 50px;
+    box-shadow: rgb(203, 219, 254) 0px 0px 15px 2px;
+    box-sizing: border-box;
+}
+
+.topics:hover {
+    box-shadow: rgb(164, 191, 255) 0px 0px 15px 5px;
+}
+
+.subheading {
+    max-width: fit-content;
+    box-sizing: border-box;
+    margin: 0px auto;
+}
+
+.description {
+    color: rgb(20, 20, 20);
+    font-size: 50px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 600;
+    margin: 0px 0px 30px 0px;
+}
+
+.feature {
+    max-width: 615px;
+    box-sizing: border-box;
+}
+
+.heading {
+    color: rgb(44, 27, 20);
+    font-size: 33px;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-top: 10px;
+}
+
+.text {
+    color: rgb(44, 27, 20);
+    font-size: 22px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.topics-image {
+    margin-left: 30px;
+    padding-top: 85px;
+    box-sizing: border-box;
+}
+
+.topics-img {
+    height: 775px;
+    width: 750px;
+    border-radius: 15px;
+    display: inline-block;
+    box-shadow: rgb(203, 219, 254) 0px 0px 15px 2px;
+}
+
+.topics-img:hover {
+    box-shadow: rgb(132, 168, 253) 0px 0px 15px 5px;
+}
+
+.section3 {
+    margin-top: 75px;
+    display: flex;
+    flex-direction: column;
+}
+
+.fitness-info {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    box-shadow:  rgb(239, 242, 248) 0px 2px 15px 5px, rgb(242, 244, 248) 0px -2px 15px 5px;
+}
+
+.fitness {
+    max-width: fit-content;
+    box-sizing: border-box;
+    padding: 35px 60px;
+}
+
+.importance {
+    max-width: fit-content;
+    box-sizing: border-box;
+}
+
+.content {
+    max-width: fit-content;
+    box-sizing: border-box;
+}
+
+.fitness-content {
+    color: rgb(44, 27, 20);
+    font-size: 22px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    list-style: outside none none;
+    line-height: 2;
+    padding-left: 0px;
+}
+
+.link {
+    padding-top: 20px;
+    padding-left: 25px;
+    display: inline-block;
+    box-sizing: border-box;
+}
+
+.view-link {
+    border-radius: 50px;
+    border: none;
+    background-color: rgb(228, 245, 254);
+    box-shadow: rgb(132, 168, 253) 0px 0px 10px 0px;
+    transition: transform 0.2s ease-in-out;
+}
+
+.view-link:hover {
+    transform: scale(1.05);
+    background-color: rgb(0, 82, 155);
+    box-shadow: rgb(96, 142, 250) 0px 0px 10px 2px;
+}
+
+.view-more {
+    text-decoration: none;
+    font-size: 25px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: rgb(0, 82, 155);
+    display: inline-block;
+    padding: 3px 12px;
+    padding-bottom: 8px;
+    transition: transform 0.2s ease-in-out;
+}
+
+.view-more:hover {
+    transform: scale(1.03);
+    color: rgb(255, 255, 255);
+}
+
+.fitness-image {
+    box-sizing: border-box;
+}
+
+.fitness-img {
+    height: 700px;
+    width: 750px;
+    display: inline-block;
+}
+
+.section4 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    margin-top: 75px;
+}
+
+.tips-info {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.tips {
+    background-color: rgb(228, 245, 254);
+    max-width: fit-content;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-left: 30px;
+    padding: 20px 50px;
+    box-shadow: rgb(203, 219, 254) 0px 0px 15px 2px;
+    box-sizing: border-box;
+}
+
+.tips:hover {
+    box-shadow: rgb(164, 191, 255) 0px 0px 15px 5px;
+}
+
+.tip {
+    width: 615px;
+    place-content: center;
+    box-sizing: border-box;
+}
+
+.tips-image {
+    box-sizing: border-box;
+    padding-top: 88px;
+}
+
+.tips-img {
+    height: 720px;
+    width: 750px;
+    display: inline-block;
+    border-radius: 15px;
+    box-shadow: rgb(203, 219, 254) 0px 0px 15px 2px;
+}
+
+.tips-img:hover {
+    box-shadow: rgb(132, 168, 253) 0px 0px 15px 5px;
+}
+
+.section5 {
+    margin-top: 75px;
+}
+
+.combination {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.bigcontainer {
+    display: flex;
+    flex-direction: row;
+    gap: 35px;
+}
+
+.container {
+    height: 180px;
+    width: 320px;
+    box-sizing: border-box;
+}
+
+.datacontainer {
+    height: 180px;
+    width: 320px;
+    background-color: rgb(228, 245, 254);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    box-shadow: rgb(203, 219, 254) 0px 0px 15px 2px;
+    transition: transform 0.2s ease-in-out;
+}
+
+.datacontainer:hover {
+    box-shadow: rgb(164, 191, 255) 0px 0px 15px 5px;
+    transform: scale(1.04);
+}
+
+.imagetext {
+    text-align: center;
+    font-size: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.imagelink {
+    text-decoration: none;
+    color: rgb(44, 27, 20);
+}
+
+.imagelink:hover {
+    cursor: pointer;
+    text-decoration: underline;
+    color: rgb(111, 78, 55);
+}

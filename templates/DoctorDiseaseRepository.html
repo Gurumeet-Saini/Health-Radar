@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="\static\Dashboard.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bangers&family=DynaPuff:wght@400..700&family=Limelight&family=Modak&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bangers&family=Borel&family=TASA+Explorer:wght@400..800&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Englebert&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <title>HEALTH RADAR</title>
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <nav class="navbar animate__animated animate__animated animate__fadeIn animate__slower 2s">
+                <div class="navsection1">
+                    <div class="BlackBG row gap12">
+                        <h1 id="Heading">DOCTOR'S DISEASE REPOSITORY</h1>
+                        <img src="\static\images\respository.png" id="logo">
+                    </div>
+                    <div class="BlackBG">
+                        <h3 class="text3 white">A trusted space where doctors share accurate and detailed information about diseases for awareness, education, and care.</h3>
+                    </div>
+                </div>
+                <div class="navsection2">
+                    <div class="section13">
+                        <div class="profile">
+                            <img src="\static\images\HealthcareProfile.png" class="profileimage">
+                        </div>
+                        <div class="buttons">
+                            <input type="button" value="PROFILE" class="button">
+                            <input type="button" value="VERIFICATION" class="button">
+                            <input type="button" value="MEMBER" class="button">
+                            <a href="{{url_for('logout')}}"><input type="button" value="LOGOUT" class="button"></a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <div class="Diseasessection1 animate__animated animate__animated animate__fadeIn animate__slower 2s">
+                <div class="Diseasessection11">
+                    <h3 class="text2" style="font-size: 30px;">Rules for Writing Disease Information</h3>
+                    <div class="textsection">
+                        <img src="\static\images\medical.png" width="50px" height="50px">
+                        <h5 class="text3">Use the full medical name of the disease.</h5>
+                    </div>
+                    <div class="textsection">
+                        <img src="\static\images\medical.png" width="50px" height="50px">
+                        <h5 class="text3">Each disease entry should include these sections - Definition, Causes, Symptoms, Treatment, Safety Tips.</h5>
+                    </div>
+                    <div class="textsection">
+                        <img src="\static\images\medical.png" width="50px" height="50px">
+                        <h5 class="text3">Write in simple, non-technical language for patients.</h5>
+                    </div>
+                    <div class="textsection">
+                        <img src="\static\images\medical.png" width="50px" height="50px">
+                        <h5 class="text3">Always use a professional, helpful, and neutral tone.</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="Diseasessection1 animate__animated animate__animated animate__fadeIn animate__slower 2s">
+                <div class="Diseasessection11">
+                    <h3 class="text2" style="font-size: 30px;">Writing Section</h3>
+                    <form action="{{url_for('addingdiseases')}}" class="formsection" method="POST">
+                        <input type="text" placeholder="Diseases Title" name="title" class="titlebox" required>
+                        <textarea placeholder="Diseases Information" rows="16" cols="70" name="info" class="infobox" required></textarea>
+                        <input type="text" placeholder="Verified By" name="name" class="titlebox" required>
+                        <button type="submit" class="button1">Save</button>
+                    </form>
+                </div>
+                <img src="\static\images\diseasesinformation.png" height="400px" width="400px">
+            </div>
+            <div class="Diseasessection1 animate__animated animate__animated animate__fadeIn animate__slower 2s">
+                {% for disease in diseases %}
+                <div class="Diseasessection11">
+                    <div class="Respositorycard">
+                        <div class="flashcard">
+                            <h3 class="text2" style="font-size: 20px;">{{disease.title}}</h3>
+                            <h3 class="text2" style="font-size: 20px;">{{disease.name}}</h3>
+                            <a href="{{url_for('viewrepository', disease_id=disease.id)}}"><input type="button" value="View" class="button"></a>
+                        </div>
+                    </div>
+                </div>
+                {% else %}
+                <h3 class="text2" style="font-size: 20px;">No diseases added yet.</h3>
+                {% endfor %}
+            </div>
+        </main>
+        <footer class="navbar2 column display margin20 gap80 animate__animated animate__animated animate__fadeIn animate__slower 2s" style="height:440px;" data-animate>
+            <div class="display row gap30">
+                <div class="display column gap12">
+                    <div class="BlackBG row display gap20">
+                        <h1 class="text2 white" style="font-size: 43px;">HEALTH RADAR</h1>
+                        <img src="\static\images\SimpleLogo.png" height="60px" width="60px">    
+                    </div>
+                    <div class="BlackBG">
+                        <h3 class="text3 white size18">Your guide to diseases,</h3>
+                        <h3 class="text3 white size18">first-aid, and emergency care</h3>
+                        <h3 class="text3 white size18">- powered by expert doctors</h3>
+                        <h3 class="text3 white size18">and trusted medical references.</h3>
+                    </div>
+                </div>
+                <div class="BlackBG display column gap12">
+                    <h1 class="text2 white size30">WANT TO STAY UPDATE?</h1>    
+                    <h3 class="text3 white size18">Subscribe To Get Latest Updates.</h3>
+                    <div class="display row">
+                        <input type="email" placeholder="Email" class="ContactUs text3" style="width: 100x; border: 2px solid white">
+                        <button class="submitbutton1 text2">SUBMIT</button>
+                    </div>
+                    <h1 class="text2 white size30">CONTACT</h1>
+                    <h3 class="text3 white size15">Email: healthradar@gmail.com</h3>
+                    <h3 class="text3 white size15">Location: Chitkara University, Punjab</h3>
+                </div>
+                <div class="BlackBG display column gap12">
+                    <h3 class="text2 white size30">SOCIAL</h3>
+                    <img src="/static/images/linkedin.png" class="socialimages">
+                    <img src="/static/images/youtube.png" class="socialimages">
+                    <img src="/static/images/instagram.png" class="socialimages">
+                    <img src="/static/images/whatsapp.png" class="socialimages">
+                </div>
+            </div>
+            <h3 class="text3 white size18">Copyright &copy; <span id="year"></span> Health Radar All Right Reserved</h3>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,52 @@
+body {
+    background-size: 100%;
+}
+
+.section1, .section2, .section3, .section4 {
+    background-color: rgb(255 255 0 / 28%);
+    margin-top: 50px;
+    padding: 20px 0;
+}
+
+.section1 {
+    margin-top: 150px;
+}
+
+.mainheading {
+    font-size: 45px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-left: 100px;
+    color: rgb(44, 27, 20);
+    margin-bottom: 20px;
+}
+
+.info, .answer, .answer1 {
+    font-size: 22px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 100px;
+    margin-right: 150px;
+    color: rgb(51, 51, 51);
+    line-height: 1.6;
+}
+
+.question, .heading {
+    font-size: 28px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-left: 100px;
+    font-weight: bold;
+    color: rgb(44, 27, 20);
+    margin-bottom: 10px;
+}
+
+.list, .list1 {
+    font-size: 22px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 120px;
+    margin-right: 150px;
+    color: rgb(51, 51, 51);
+    line-height: 2;
+}
+
+.list li::marker, .list1 li::marker {
+    color: rgb(78, 132, 8);
+}

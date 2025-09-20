@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="\static\Home.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bangers&family=DynaPuff:wght@400..700&family=Limelight&family=Modak&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bangers&family=Borel&family=TASA+Explorer:wght@400..800&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Englebert&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <title>HEALTH RADAR</title>
+</head>
+
+<body>
+    <section class="section one">
+        <header>
+            <nav id="top" class="navbar1" data-animate>
+                <ul class="row display" style="gap:40px;">
+                    <li class="text2 size20"><a class="a1" href="#top">HOME</a></li>
+                    <li class="text2 size20"><a class="a1" href="#about">ABOUT</a></li>
+                    <li class="text2 size20"><a class="a1" href="#impact">IMPACT</a></li>
+                    <li class="text2 size20"><a class="a1" href="#insights">INSIGHTS</a></li>
+                    <li class="text2 size20"><a class="a1" href="#ourteam">OUR TEAM</a></li>
+                    <li class="text2 size20"><a class="a1" href="#contactus">CONTACT US</a></li>
+                </ul>
+            </nav>
+            <nav class="navbar2 column display gap12" data-animate>
+                <div class="BlackBG row display gap20">
+                    <h1 class="Heading">WELCOME TO HEALTH RADAR</h1>
+                    <img src="\static\images\SimpleLogo.png" id="logo">
+                </div>
+                <div class="BlackBG display">
+                    <h3 class="text3 white">Your guide to diseases, first-aid, and emergency care - powered by expert doctors
+                        and trusted medical references.</h3>
+                </div>
+            </nav>
+        </header>
+        <div id="about" class="AboutSection1" data-animate>
+            <div class="AboutSection11 column display">
+                <img src="\static\images\AboutMember.png" class="images">
+                <a href="{{url_for('register', role='member')}}"><input type="button" value="LET'S START" class="button"></a>
+            </div>
+            <div class="AboutSectionAll">
+                <div class="AboutHeading display">
+                    <h3 class="text2 size20">WHAT IS HEALTH RADAR FOR MEMBERS</h3>
+                </div>
+                <div class="AboutSection12 column display">
+                    <p class="text3" style="font-weight: bold;">HealthRadar is more than just a health app - it's your
+                        trusted AI powered health companion. Our mission
+                        is to make healthcare knowledge simple, accessible, and reliable for everyone, whether you are a
+                        student, a parent, a working professional, or a senior citizen.<br><br>
+                        We understand that in times of medical uncertainty, quick and accurate information can make all
+                        the
+                        difference. That's why HealthRadar brings together verified doctors, trusted medical references,
+                        and
+                        easy-to-follow guides to empower people with the right knowledge at the right time.<br><br>
+                        From understanding everyday health problems to learning how to handle emergencies, HealthRadar
+                        ensures you never feel helpless when it comes to health.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section two">
+        <div class="AboutSection1"
+            style="background: linear-gradient(to top, #FFFFFF, #E8F0FE); margin-top:20px;"
+            data-animate>
+            <div class="AboutSectionAll">
+                <div class="AboutHeading display">
+                    <h3 class="text2">WHAT IS HEALTH RADAR FOR DOCTORS</h3>
+                </div>
+                <div class="AboutSection12 column display">
+                    <p class="text3" style="font-weight: bold;">HealthRadar is not just a health platform for patients,
+                        but also a powerful AI powered health companion for doctors.
+                        Our goal is to give healthcare professionals a space where they can share knowledge, organize
+                        medical information, and support patients more effectively.
+                        By bridging the gap between medical expertise and patient understanding, HealthRadar ensures
+                        that doctors
+                        valuable insights reach the people who need them most.<br><br>
+                        Through our Doctor's Repository, medical professionals can easily add disease information,
+                        highlight symptoms, explain causes, and share treatment guidance in a structured way.<br><br>
+                        With HealthRadar, doctors gain a platform where their expertise is respected, their
+                        contributions are recognized, and their impact goes beyond the clinic walls.
+                        Together, we build a healthcare ecosystem that is collaborative, reliable, and future-ready.</p>
+                </div>
+            </div>
+            <div class="AboutSection11 column display">
+                <img src="\static\images\AboutDoctor.png" class="images">
+                <a href="{{url_for('register', role='doctor')}}"><input type="button" value="LET'S START" class="button"></a>
+            </div>
+        </div>
+        <div id="impact" class="headingbar column display margin20" data-animate>
+            <div class="BlackBG row display gap20">
+                <h1 class="Heading">HOW HEALTH RADAR HELPS USERS AND DOCTORS</h1>
+                <img src="\static\images\SimpleLogo.png" id="logo" style="margin-top: 2.5%;">
+            </div>
+            <div class="BlackBG">
+                <h3 class="text3 white">Explore AI Insights, Doctor Contributions, and Pre-Built Health Resources.</h3>
+            </div>
+        </div>
+    </section>
+    <section class="section three" data-animate>
+        <div class="ContentSection row display">
+            <div class="Boxs column display">
+                <h3 class="AIText display">HOW</h3>
+                <h3 class="AIText display">AI</h3>
+                <h3 class="AIText display">WORKS</h3>
+                <h3 class="AIText display">TO</h3>
+            </div>
+            <div class="Boxs column display gap12">
+                <img src="\static\images\Diseases.png" width="130px" height="130px">
+                <h3 class="AIText display">KNOW ABOUT DISEASES?</h3>
+            </div>
+            <div class="Boxs column display" style="width: 500px;">
+                <h3 class="AIText display">USER INTERACTION</h3>
+                <p class="AIText2">• User simply enters a disease name in chatbot.</p>
+                <p class="AIText2">• Chatbot provides details in five fixed sections:</p>
+                <p class="AIText2">Definition, Causes, Symptoms, Treatment, Safety Tips</p>
+            </div>
+        </div>
+        <div class="ContentSection row linear display margin20" data-animate>
+            <div class="Boxs column display">
+                <h3 class="AIText display">HOW</h3>
+                <h3 class="AIText display">THE DOCTOR</h3>
+                <h3 class="AIText display">REPOSITORY</h3>
+                <h3 class="AIText display">WORKS TO</h3>
+            </div>
+            <div class="Boxs column display gap20">
+                <img src="\static\images\Diseases.png" width="130px" height="130px">
+                <h3 class="AIText display">KNOW ABOUT DISEASES?</h3>
+            </div>
+            <div class="Boxs column display" style="width: 520px;">
+                <h3 class="AIText display">KNOWLEDGE CONTRIBUTION</h3>
+                <p class="AIText2">• Doctor create diseases entries with:</p>
+                <p class="AIText2">Title, Definition, Causes, Symptoms, Treatment, Safety Tips</p>
+                <br>
+                <h3 class="AIText display">IMPACT FOR USERS</h3>
+                <p class="AIText2">• Members get access to doctor-approved disease insights.</p>
+            </div>
+        </div>
+        <div class="ContentSection row display margin20" data-animate>
+            <div class="Boxs column display">
+                <h3 class="AIText display">HOW</h3>
+                <h3 class="AIText display">PRE-BUILT</h3>
+                <h3 class="AIText display">CONTENT IN</h3>
+            </div>
+            <div class="Boxs column display gap20">
+                <img src="\static\images\HealthLibrary.png" width="170px" height="130px">
+                <h3 class="AIText display" style="font-size: 29px;">HEALTH LIBRARY HELPS USERS?</h3>
+            </div>
+            <div class="Boxs column display" style="width: 520px;">
+                <h3 class="AIText display">IT INCLUDES</h3>
+                <p class="AIText2">• Step-by-step guides, First-Aid & Emergency Help, Medical Tools instructions, and
+                    Safety Tips.</p>
+                <br>
+                <h3 class="AIText display">WHICH BENEFITS</h3>
+                <p class="AIText2">• Users quickly get trusted information to handle health situations safely and
+                    confidently.</p>
+            </div>
+        </div>
+    </section>
+    <section class="section four">
+        <div class="ContentSection row linear display" style="margin-top: 106px;" data-animate>
+            <div class="Boxs column display">
+                <h3 class="AIText display">HOW</h3>
+                <h3 class="AIText display">THE USERS</h3>
+                <h3 class="AIText display">GET HELP</h3>
+            </div>
+            <div class="Boxs column display gap20">
+                <img src="\static\images\medicaltutorials.png" width="130px" height="130px">
+                <h3 class="AIText display">FROM TUTORIALS?</h3>
+            </div>
+            <div class="Boxs column display" style="width: 520px;">
+                <h3 class="AIText display">TUTORIAL CONTENT</h3>
+                <p class="AIText2">• Covers medical practices, wellness tips, and emergency care.</p>
+                <p class="AIText2">• Verified doctors create and manage video & article tutorials.</p>
+                <br>
+                <h3 class="AIText display">IMPACT FOR USERS</h3>
+                <p class="AIText2">• Users access verified tutorials anytime.</p>
+            </div>
+        </div>
+        <nav id="insights" class="navbar2 column display margin20 gap12" data-animate>
+            <div class="BlackBG row display gap20">
+                <h1 class="Heading">LATEST IN HEALTH AND WELLNESS</h1>
+                <img src="\static\images\SimpleLogo.png" id="logo">
+            </div>
+            <div class="BlackBG">
+                <h3 class="text3 white" style="font-size: 18px;">Trusted health news, trends, and expert updates — refreshed
+                    daily.</h3>
+            </div>
+        </nav>
+        <div id="news" class="news" data-animate></div>
+    </section>
+    <section class="section four" style="margin-top: 390px;">
+        <div id="ourteam" class="headingbar column display gap30" style="height:560px;" data-animate>
+            <div class="display gap12" style="flex-direction:column;">
+                <div class="BlackBG row display gap20">
+                    <h1 class="Heading" style="margin-top: 0%;">BEHIND HEALTH RADAR</h1>
+                </div>
+                <div class="BlackBG">
+                    <h3 class="text3 white" style="font-size: 18px;">The faces and minds who turned an idea into reality.</h3>
+                </div>
+            </div>
+            <div class="display" style="flex-direction:row; gap:80px;">
+                <div class="display column gap12">
+                    <div class="ourteam display">
+                        <img src="/static/images/TeamTirangaParas.jpg" class="ourteamimages">
+                    </div>
+                    <div class="BlackBG">
+                        <h3 class="text1" style="font-size: 18px;">Paras Dhiman</h3>
+                    </div>
+                </div>
+                <div class="display column" style="gap: 11px;">
+                    <div class="ourteam display">
+                        <img src="/static/images/TeamTirangaMayank.jpg" class="ourteamimages">
+                    </div>
+                    <div class="BlackBG">
+                        <h3 class="text1" style="font-size: 18px;">Mayank Chanana</h3>
+                    </div>
+                </div>
+                <div class="display column" style="gap: 11px;">
+                    <div class="ourteam display">
+                        <img src="/static/images/TeamTirangaGurumeet.jpg" class="ourteamimages">
+                    </div>
+                    <div class="BlackBG">
+                        <h3 class="text1" style="font-size: 18px;">Gurumeet Saini</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="contactus" class="ContactSection display row gap30" data-animate>
+            <form class="column gap12">
+                <h3 class="text2 white size30">CONTACT US</h3>
+                <div class="row gap12">
+                    <input type="text" placeholder="Name" class="ContactUs text3">
+                    <input type="email" placeholder="Email" class="ContactUs text3">
+                </div>
+                <input type="text" placeholder="Subject" class="ContactUs text3" style="width: 592px;">
+                <textarea placeholder="Your Message" rows="17" cols="70" class="ContactUsBox text3"></textarea>
+                <button class="submitbutton text2">SUBMIT</button>
+            </form>
+            <img src="/static/images/ContactUs.png" class="images">
+        </div> 
+        <footer class="navbar2 column display margin20 gap80" style="height:440px;" data-animate>
+            <div class="display row gap30">
+                <div class="display column gap12">
+                    <div class="BlackBG row display gap20">
+                        <h1 class="Heading white" style="font-size: 43px;">HEALTH RADAR</h1>
+                        <img src="\static\images\SimpleLogo.png" height="60px" width="60px">    
+                    </div>
+                    <div class="BlackBG">
+                        <h3 class="text3 white size18">Your guide to diseases,</h3>
+                        <h3 class="text3 white size18">first-aid, and emergency care</h3>
+                        <h3 class="text3 white size18">- powered by expert doctors</h3>
+                        <h3 class="text3 white size18">and trusted medical references.</h3>
+                    </div>
+                </div>
+                <div class="BlackBG display column gap12">
+                    <h3 class="text2 white size30">QUICK LINKS</h3>
+                    <ul>
+                        <li class="text1 size18"><a class="a2" href="#top">HOME</a></li>
+                        <li class="text1 size18"><a class="a2" href="#about">ABOUT</a></li>
+                        <li class="text1 size18"><a class="a2" href="#impact">IMPACT</a></li>
+                        <li class="text1 size18"><a class="a2" href="#insights">INSIGHTS</a></li>
+                        <li class="text1 size18"><a class="a2" href="#ourteam">OUR TEAM</a></li>
+                        <li class="text1 size18"><a class="a2" href="#contactus">CONTACT US</a></li>
+                    </ul>
+                </div>
+                <div class="BlackBG display column gap12">
+                    <h1 class="text2 white size30">WANT TO STAY UPDATE?</h1>    
+                    <h3 class="text1 size18">Subscribe To Get Latest Updates.</h3>
+                    <div class="display row">
+                        <input type="email" placeholder="Email" class="ContactUs text3" style="width: 100x; border: 2px solid white">
+                        <button class="submitbutton1 text2">SUBMIT</button>
+                    </div>
+                    <h1 class="text2 white size30">CONTACT</h1>
+                    <h3 class="text1 size15">Email: healthradar@gmail.com</h3>
+                    <h3 class="text1 size15">Location: Chitkara University, Punjab</h3>
+                </div>
+                <div class="BlackBG display column gap12">
+                    <h3 class="text2 white size30">SOCIAL</h3>
+                    <img src="/static/images/linkedin.png" class="socialimages">
+                    <img src="/static/images/youtube.png" class="socialimages">
+                    <img src="/static/images/instagram.png" class="socialimages">
+                    <img src="/static/images/whatsapp.png" class="socialimages">
+                </div>
+            </div>
+            <h3 class="text3 white size18">Copyright &copy; <span id="year"></span> Health Radar All Right Reserved</h3>
+        </footer>
+    </section>
+    <script type="text/javascript" src="\static\Home.js"></script>
+</body>
+</html>

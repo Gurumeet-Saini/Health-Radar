@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="\static\Dashboard.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bangers&family=DynaPuff:wght@400..700&family=Limelight&family=Modak&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bangers&family=Borel&family=TASA+Explorer:wght@400..800&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Englebert&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <title>HEALTH RADAR</title>
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <nav class="navbar animate__animated animate__animated animate__fadeIn animate__slower 2s">
+                <div class="navsection1">
+                    <div class="BlackBG row gap12">
+                        <h1 id="Heading">COMPREHENSIVE DISEASE INFORMATION</h1>
+                        <img src="\static\images\Disease.png" id="logo">
+                    </div>
+                    <div class="BlackBG">
+                        <h3 class="text3 white">Explore in-depth knowledge about diseases from both experts and trusted resources.</h3>
+                    </div>
+                </div>
+                <div class="navsection2">
+                    <div class="section13">
+                        <div class="profile">
+                            <img src="\static\images\HealthcareProfile.png" class="profileimage">
+                        </div>
+                        <div class="buttons">
+                            <input type="button" value="PROFILE" class="button">
+                            <a href="{{url_for('logout')}}"><input type="button" value="LOGOUT" class="button"></a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <div class="Diseasessection1 column gap20 animate__animated animate__animated animate__fadeIn animate__slower 2s" style="display: flex; flex-direction:column; justify-content:center;">
+                <h3 class="text2">Ask anything about diseases and get instant answers</h3>
+                <form id="form" method="POST">
+                    <label class="text3 size20" for="disease">Enter disease name:</label>
+                    <input type="text" id="disease" name="disease" required>
+                    <button class="button" type="submit">Submit</button>
+                </form>
+                <textarea class=" infobox text3 size15" id="answerField" placeholder="Information will appear here..." readonly></textarea>
+            </div>
+        </main>
+        <footer class="navbar2 column display margin20 gap80 animate__animated animate__animated animate__fadeIn animate__slower 2s" style="height:440px;" data-animate>
+            <div class="display row gap30">
+                <div class="display column gap12">
+                    <div class="BlackBG row display gap20">
+                        <h1 class="text2 white" style="font-size: 43px;">HEALTH RADAR</h1>
+                        <img src="\static\images\SimpleLogo.png" height="60px" width="60px">    
+                    </div>
+                    <div class="BlackBG">
+                        <h3 class="text3 white size18">Your guide to diseases,</h3>
+                        <h3 class="text3 white size18">first-aid, and emergency care</h3>
+                        <h3 class="text3 white size18">- powered by expert doctors</h3>
+                        <h3 class="text3 white size18">and trusted medical references.</h3>
+                    </div>
+                </div>
+                <div class="BlackBG display column gap12">
+                    <h1 class="text2 white size30">WANT TO STAY UPDATE?</h1>    
+                    <h3 class="text3 white size18">Subscribe To Get Latest Updates.</h3>
+                    <div class="display row">
+                        <input type="email" placeholder="Email" class="ContactUs text3" style="width: 100x; border: 2px solid white">
+                        <button class="submitbutton1 text2">SUBMIT</button>
+                    </div>
+                    <h1 class="text2 white size30">CONTACT</h1>
+                    <h3 class="text3 white size15">Email: healthradar@gmail.com</h3>
+                    <h3 class="text3 white size15">Location: Chitkara University, Punjab</h3>
+                </div>
+                <div class="BlackBG display column gap12">
+                    <h3 class="text2 white size30">SOCIAL</h3>
+                    <img src="/static/images/linkedin.png" class="socialimages">
+                    <img src="/static/images/youtube.png" class="socialimages">
+                    <img src="/static/images/instagram.png" class="socialimages">
+                    <img src="/static/images/whatsapp.png" class="socialimages">
+                </div>
+            </div>
+            <h3 class="text3 white size18">Copyright &copy; <span id="year"></span> Health Radar All Right Reserved</h3>
+        </footer>
+    </div>
+    <script>
+    const form = document.getElementById("form"); // ← get the form by id
+    form.addEventListener("submit", async function(e) {
+        e.preventDefault(); // prevent default HTML submission
+
+        const disease = document.getElementById("disease").value;
+
+        const response = await fetch("/newdiseaseschatbot", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ disease: disease })
+        });
+
+        const data = await response.json();
+        document.getElementById("answerField").value = data.answer || data.error;
+
+        form.reset();
+    });
+</script>
+
+</body>
+</html>

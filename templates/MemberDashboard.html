@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="\static\Dashboard.css">
+    <script type="text/javascript" src="\static\DashBoard.js"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bangers&family=DynaPuff:wght@400..700&family=Limelight&family=Modak&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bangers&family=Borel&family=TASA+Explorer:wght@400..800&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Englebert&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=TASA+Orbiter:wght@400..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <title>HEALTH RADAR</title>
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <nav class="navbar animate__animated animate__animated animate__fadeIn animate__slower 2s">
+                <div class="navsection1">
+                    <div class="BlackBG row gap12">
+                        <h1 id="Heading"> WELCOME DR. {{name}} TO HEALTH RADAR</h1>
+                        <img src="\static\images\SimpleLogo.png" id="logo">
+                    </div>
+                    <div class="BlackBG">
+                        <h3 class="text3 white">Your guide to diseases, first-aid, and emergency care - powered by expert doctors
+                            and trusted medical references.</h3>
+                    </div>
+                </div>
+                <div class="navsection2">
+                    <div class="section13">
+                        <div class="profile">
+                            <img src="\static\images\HealthcareProfile.png" class="profileimage">
+                        </div>
+                        <div class="buttons">
+                            <input type="button" value="PROFILE" class="button">
+                            <a href="{{url_for('logout')}}"><input type="button" value="LOGOUT" class="button"></a>
+                        </div>
+                        <div class="profilecard">
+                            <h3 class="text3"></h3>
+                            <p></p>
+                            <p></p>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <div class="section1 animate__animated animate__animated animate__fadeIn animate__slower 2s">
+                <div>
+                    <div class="subsection11">
+                        <img src="\static\images\medical.png" width="50px" height="50px">
+                        <h2 class="text2 margin13">Comprehensive Disease Information</h2>
+                    </div>
+                    <div class="section12">
+                        <h3 class="text1">Comprehensive disease information for learning, awareness, and better health management.</h3>
+                    </div>
+                    <a href="{{url_for('diseases')}}"><input type="button" value="LET'S START" class="button"></a>
+                </div>
+                <img src="\static\images\prevent.png" class="images">
+            </div>
+            <div class="section1 animate__animated animate__animated animate__fadeIn animate__slower 2s">
+                <div>
+                    <div class="subsection11">
+                        <img src="\static\images\medical.png" width="50px" height="50px">
+                        <h2 class="text2 margin13">Health Library</h2>
+                    </div>
+                    <div class="section12">
+                        <h3 class="text1">Explore a comprehensive resource on diseases, treatments, drugs, supplements, and more—for awareness, education, and better health understanding.</h3>
+                    </div>
+                    <a href="{{url_for('healthlibrary')}}"><input type="button" value="LET'S START" class="button"></a>
+                </div>
+                <img src="\static\images\medicalbook.png" class="images">
+            </div>
+            <div class="section1 animate__animated animate__animated animate__fadeIn animate__slower 2s">
+                <div>
+                    <div class="subsection11">
+                        <img src="\static\images\medical.png" width="50px" height="50px">
+                        <h2 class="text2 margin13">Health Tutorials</h2>
+                    </div>
+                    <div class="section12">
+                        <h3 class="text1">Step-by-step guides and tutorials to simplify complex health topics for learning, awareness, and daily care.</h3>
+                    </div>
+                    <input type="button" value="LET'S START" class="button">
+                </div>
+                <img src="\static\images\medicaltutorials.png" class="images">
+            </div>
+        </main>
+        <footer class="navbar2 column display margin20 gap80 animate__animated animate__animated animate__fadeIn animate__slower 2s" style="height:440px;" data-animate>
+            <div class="display row gap30">
+                <div class="display column gap12">
+                    <div class="BlackBG row display gap20">
+                        <h1 class="text2 white" style="font-size: 43px;">HEALTH RADAR</h1>
+                        <img src="\static\images\SimpleLogo.png" height="60px" width="60px">    
+                    </div>
+                    <div class="BlackBG">
+                        <h3 class="text3 white size18">Your guide to diseases,</h3>
+                        <h3 class="text3 white size18">first-aid, and emergency care</h3>
+                        <h3 class="text3 white size18">- powered by expert doctors</h3>
+                        <h3 class="text3 white size18">and trusted medical references.</h3>
+                    </div>
+                </div>
+                <div class="BlackBG display column gap12">
+                    <h1 class="text2 white size30">WANT TO STAY UPDATE?</h1>    
+                    <h3 class="text3 white size18">Subscribe To Get Latest Updates.</h3>
+                    <div class="display row">
+                        <input type="email" placeholder="Email" class="ContactUs text3" style="width: 100x; border: 2px solid white">
+                        <button class="submitbutton1 text2">SUBMIT</button>
+                    </div>
+                    <h1 class="text2 white size30">CONTACT</h1>
+                    <h3 class="text3 white size15">Email: healthradar@gmail.com</h3>
+                    <h3 class="text3 white size15">Location: Chitkara University, Punjab</h3>
+                </div>
+                <div class="BlackBG display column gap12">
+                    <h3 class="text2 white size30">SOCIAL</h3>
+                    <img src="/static/images/linkedin.png" class="socialimages">
+                    <img src="/static/images/youtube.png" class="socialimages">
+                    <img src="/static/images/instagram.png" class="socialimages">
+                    <img src="/static/images/whatsapp.png" class="socialimages">
+                </div>
+            </div>
+            <h3 class="text3 white size18">Copyright &copy; <span id="year"></span> Health Radar All Right Reserved</h3>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="\static\Register.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bangers&family=DynaPuff:wght@400..700&family=Limelight&family=Modak&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bangers&family=Borel&family=TASA+Explorer:wght@400..800&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Englebert&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=TASA+Orbiter:wght@400..800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <title>HEALTH RADAR</title>
+</head>
+<body>
+    <div class="wrapper">
+        <header class="animate__animated animate__animated animate__fadeIn animate__slower 2s">
+            <nav class="navbar2 column display gap12" data-animate>
+                <div class="BlackBG row display gap20">
+                    <h1 class="Heading">WELCOME TO HEALTH RADAR</h1>
+                    <img src="\static\images\SimpleLogo.png" id="logo">
+                </div>
+                <div class="BlackBG display">
+                    <h3 class="text3 white">Your guide to diseases, first-aid, and emergency care - powered by expert doctors
+                        and trusted medical references.</h3>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <div class="display gap30 animate__animated animate__animated animate__fadeIn animate__slower 2s">
+                <div class="Box">
+                    <form class="flashcard" id="registerform" method="POST">
+                    <img src="\static\images\Member.png" class="images">
+                    <h2 class="text2" style="font-size: 40px;">JOIN AS {{role.capitalize()}}</h2>
+                    <h2 class="text2">ALREADY A {{role.capitalize()}}? <a href="{{url_for('login', role=role)}}">LOGIN</a></h2>
+                    <input type="text" class="field" placeholder="FULL NAME" style="margin-top: 0px;" name="name" id="n1" required>
+                    <input type="text" class="field" placeholder="USERNAME" name="username" id="n2" required>
+                    <input type="text" class="field" placeholder="EMAIL" name="email" id="n3" required>
+                    <input type="password" class="field" placeholder="PASSWORD" name="password" id="n4" required>
+                    <button type="submit" class="button">REGISTER</button>
+                    <a href="{{url_for('home')}}"><button type="button" class="button">HOME</button></a>
+                    </form>
+                </div>
+                <video class="video" width="320" height="240" autoplay muted loop playsinline>
+                    <source src="\static\images\Register.mp4" type="video/mp4" class="video" >
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

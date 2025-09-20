@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Library</title>
+    <link rel="stylesheet" href="/static/HealthLibrary.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <main>
+        <section class="section1">
+            <div class="info">
+                <p class="pageheading"> Health Library 🧠</p>
+                <p class="tagline">Caring begins with understanding. Explore, learn, and stay healthy</p>
+            </div>
+        </section>
+        <section class="section2">
+            <div class="topics-info">
+                <div class="subheading">
+                    <p class="description">Featured topics</p>
+                </div>
+                <div class="topics">
+                    <div class="feature">
+                        <p class="heading">🛡 Immune System</p>
+                        <p class="text">Your immune system is a network of organs, white blood cells, proteins and
+                            chemicals that work together to protect you from invaders (like germs) that can harm you.
+                        </p>
+                    </div>
+                    <div class="feature">
+                        <p class="heading">🤧 Cough</p>
+                        <p class="text">Cough is a reflex that forces bursts of air from your airways, through your
+                            throat
+                            and mouth. Common causes include allergies, asthma, infections and acid reflux.</p>
+                    </div>
+                    <div class="feature">
+                        <p class="heading">🗣 Sore Throat</p>
+                        <p class="text">A sore throat (pharyngitis) is a scratchy or burning feeling in your throat.
+                            Most
+                            sore throats happen because of a viral infection, like the common cold or flu.</p>
+                    </div>
+                    <div class="feature">
+                        <p class="heading">🤒 Influenza</p>
+                        <p class="text">The flu is a common illness you get from the influenza virus. You're at risk for
+                            serious complications if you have an underlying health condition or are pregnant.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="topics-image">
+                <img src="/static/images/topics.jpg" alt="featured topics" class="topics-img">
+            </div>
+        </section>
+        <section class="section3">
+            <div class="subheading">
+                <p class="description">Fitness and Exercises</p>
+            </div>
+            <div class="fitness-info">
+                <div class="fitness">
+                    <div class="importance">
+                        <p class="heading">Importance of Regular Exercises</p>
+                    </div>
+                    <div class="content">
+                        <ul class="fitness-content">
+                            <li>➤&nbsp;Helps maintain a healthy weight</li>
+                            <li>➤&nbsp;Reduces risk of chronic diseases</li>
+                            <li>➤&nbsp;Improves mental health and boosts mood</li>
+                        </ul>
+                    </div>
+                    <div class="importance">
+                        <p class="heading">Types of Exercise</p>
+                    </div>
+                    <div class="content">
+                        <ul class="fitness-content">
+                            <li>➤&nbsp;<strong>Aerobic (Cardio):</strong> Running, cycling, swimming</li>
+                            <li>➤&nbsp;<strong>Strength Training:</strong> Weight lifting, resistance bands</li>
+                            <li>➤&nbsp;<strong>Balance Exercises:</strong> Tai chi, stability training</li>
+                        </ul>
+                    </div>
+                    <div class="importance">
+                        <p class="heading">Benefits Beyond Physical Health</p>
+                    </div>
+                    <div class="content">
+                        <ul class="fitness-content">
+                            <li>➤&nbsp;Improves sleep quality</li>
+                            <li>➤&nbsp;Reduces stress and anxiety</li>
+                            <li>➤&nbsp;Boosts energy levels and productivity</li>
+                        </ul>
+                    </div>
+                    <div class="link">
+                        <button class="view-link">
+                            <a href="" class="view-more">Go to Fitness and Exercises Page</a>
+                        </button>
+                    </div>
+                </div>
+                <div class="fitness-image">
+                    <img src="/static/images/fitness.png" alt="fitness and exercises" class="fitness-img">
+                </div>
+            </div>
+        </section>
+        <section class="section4">
+            <div class="tips-image">
+                <img src="/static/images/tips.jpg" alt="health tips" class="tips-img">
+            </div>
+            <div class="tips-info">
+                <div class="subheading">
+                    <p class="description">Health Tips</p>
+                </div>
+                <div class="tips">
+                    <div class="tip">
+                        <p class="heading">💧 Stay Hydrated</p>
+                        <p class="text">Drinking enough water every day keeps your body energized, supports digestion,
+                            and
+                            helps flush out toxins. Aim for 7-8 glasses daily.</p>
+                    </div>
+                    <div class="tip">
+                        <p class="heading">🥦 Eat a Balanced Diet</p>
+                        <p class="text">Include plenty of fruits, vegetables, whole grains, and proteins in your meals.
+                            A
+                            colorful plate often means you're getting a variety of nutrients.</p>
+                    </div>
+                    <div class="tip">
+                        <p class="heading">🚶 Stay Active</p>
+                        <p class="text">Regular exercise, even just a 30-minute walk, strengthens your heart, improves
+                            mood, and keeps your body fit.</p>
+                    </div>
+                    <div class="tip">
+                        <p class="heading">😴 Prioritize Sleep</p>
+                        <p class="text">Quality sleep helps your body recover, boosts memory, and strengthens immunity.
+                            Try
+                            to sleep 7-9 hours every night.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section5">
+            <div class="subheading">
+                <p class="description">Some Health Library Categories</p>
+            </div>
+            <div class="combination">
+                <div class="bigcontainer">
+                    <div class="container">
+                        <div class="datacontainer">
+                            <img src="/static/images/diseases and conditions.png" alt="diseases and conditions">
+                        </div>
+                        <p class="imagetext"> <a href="{{url_for('diseases_and_conditions')}}"
+                                class="imagelink">Diseases and Conditions</a> </p>
+                    </div>
+                    <div class="container">
+                        <div class="datacontainer">
+                            <img src="/static/images/medical treatments.png" alt="first aid">
+                        </div>
+                        <p class="imagetext"> <a href="{{url_for('first_aid')}}" class="imagelink">First Aid</a> </p>
+                    </div>
+                    <div class="container">
+                        <div class="datacontainer">
+                            <img src="/static/images/drugs and supplements.png" alt="drugs and supplements">
+                        </div>
+                        <p class="imagetext"> <a href="" class="imagelink">Drugs and Supplemments</a> </p>
+                    </div>
+                    <div class="container">
+                        <div class="datacontainer">
+                            <img src="/static/images/tests and procedures.png" alt="tests and procedures">
+                        </div>
+                        <p class="imagetext"> <a href="" class="imagelink">Tests and Procedures</a> </p>
+                    </div>
+                </div>
+                <div class="bigcontainer">
+                    <div class="container">
+                        <div class="datacontainer">
+                            <img src="/static/images/symptoms.png" alt="symptoms">
+                        </div>
+                        <p class="imagetext"> <a href="" class="imagelink">Symptoms</a> </p>
+                    </div>
+                    <div class="container">
+                        <div class="datacontainer">
+                            <img src="/static/images/tutorials.png" alt="tutorials">
+                        </div>
+                        <p class="imagetext"> <a href="" class="imagelink">Tutorials</a> </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>

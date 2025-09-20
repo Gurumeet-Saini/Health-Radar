@@ -1,0 +1,185 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    background-color: rgba(198, 198, 198, 0.2);
+    height: 100%;
+    margin: 0;
+}
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+main{
+    flex: 1;
+}
+
+.text2{
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+}
+.text3{
+    font-size: 22px;
+    font-family: "Englebert", cursive;
+    font-weight: 400;
+    font-style: normal;
+    text-align: justify;
+}
+
+.white{
+    color: white;
+}
+
+.display{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.row{
+    display: flex;
+    flex-direction: row;
+}
+.column{
+    display: flex;
+    flex-direction: column;
+}
+
+.gap12{
+    gap: 12px;
+}
+.gap20{
+    gap: 20px;
+}
+.gap30{
+    gap: 30px;
+}
+.margin20{
+    margin-top: 20px;
+}
+.size45{
+    font-size: 45px;
+}
+
+.navbar2{
+    background-image: url(/static/images/navbar.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 230px;
+    padding: 25px 25px;
+}
+#logo{
+    height: 70px;
+    width: 70px;
+    margin-top: 1.5%;
+}
+.Heading{
+    color: white;
+    font-size: 50px;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+    margin-top: 5.5%;
+}
+.BlackBG{
+    background-color: rgba(0, 0, 0, 0.4);
+    box-shadow: 0 0 6px 6px rgba(0, 0, 0, 0.4);
+    width: fit-content;
+    padding: 10px 10px 0 10px;
+}
+
+.Box{
+    background-color: #97deff;
+    border-radius: 10px;
+    height: 500px;
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1.5%;
+}
+
+.flashcard{
+    position: relative;
+    background: linear-gradient(to top, #E8F0FE, #FFFFFF);
+    border-radius: 10px;
+    height: 95%;
+    width: 95%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2%;
+    overflow: hidden;
+}
+
+.images{
+    height: 100px;
+    width: 100px;
+}
+.field{
+    height: 30px;
+    width: 290px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    background-color: #97deff;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 5px;
+    font-size: 20px;
+    font-family: "TASA Orbiter", sans-serif;
+    font-weight: bolder;
+    font-optical-sizing: auto;
+    font-style: normal;
+    outline: none;
+    transition: transform 0.3s ease;
+}
+input::placeholder{
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+
+.button{
+    width: 115px;
+    height: 30px;
+    background-color: #97deff;
+    border: 3px solid black;
+    border-radius: 10px;
+    font-size: 21px;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+    transition: transform 0.3s ease;
+}
+.button:hover{
+    cursor: pointer;
+    transform: scale(1.05);
+    box-shadow: 0 8px 8px rgba(0,0,0,0.6);
+}
+.field:hover{
+    cursor: pointer;
+    transform: scale(1.05);
+    box-shadow: 0 8px 8px rgba(0,0,0,0.6);
+}
+.video{
+    border-radius: 40%;
+    transition: transform 0.3s ease;
+}
+.video:hover{
+    cursor: pointer;
+    transform: scale(1.05);
+    box-shadow: 0 8px 8px rgba(0,0,0,0.6);
+}

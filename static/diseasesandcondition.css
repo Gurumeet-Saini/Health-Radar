@@ -1,0 +1,150 @@
+body {
+    background-size: 100%;
+}
+
+.subheading {
+    max-width: fit-content;
+    margin: 40px auto;
+    box-sizing: border-box;
+}
+
+.description {
+    color: rgb(20, 20, 20);
+    font-size: 50px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 600;
+    margin: 0px;
+}
+
+.combination {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 100px;
+}
+
+.bigcontainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.container {
+    height: 370px;
+    width: 330px;
+    box-sizing: border-box;
+}
+
+.card {
+    height: 370px;
+    width: 350px;
+    position: relative;
+    transition: 0.4s ease-in;
+    transform-style: preserve-3d;
+}
+
+.card:hover {
+    transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+    position: absolute;
+    backface-visibility: hidden;
+    border-radius: 10px;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.2), 0px -2px 10px rgba(0,0,0,0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-front {
+    height: 370px;
+    width: 350px;
+}
+
+.image {
+    height: 370px;
+    width: 350px;
+    border-radius: 10px;
+}
+
+.card-back {
+    background-color: rgb(228, 245, 254);
+    transform: rotateY(180deg);
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 0px;
+    height: 370px;
+    width: 350px;
+    overflow-y: auto;
+    border: 5px solid rgb(0, 82, 155);
+}
+
+.card-content {
+    text-align: left;
+    box-sizing: border-box;
+}
+
+.card-text {
+    font-size: 22px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(44, 27, 20);
+    padding: 0px 50px;
+}
+
+.link { 
+    display: flex;
+    margin: 0px auto 20px auto;
+    box-sizing: border-box;
+}
+
+.view-link {
+    border-radius: 50px;
+    border: none;
+    background-color: rgb(0, 82, 155);
+    box-shadow:  rgb(12, 127, 250) 0px 0px 10px 0px;
+    transition: transform 0.2s ease-in-out;
+}
+
+.view-link:hover {
+    transform: scale(1.05);
+}
+
+.view-more {
+    text-decoration: none;
+    font-size: 25px;
+    font-family: cursive;
+    color: rgb(255, 255, 255);
+    display: inline-block;
+    padding: 0px 8px;
+    padding-bottom: 5px;
+    transition: transform 0.2s ease-in-out;
+}
+
+.view-more:hover {
+    transform: scale(1.03);
+}
+
+.image-text {
+    text-align: center;
+    font-size: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.image-link {
+    text-decoration: none;
+    color: rgb(44, 27, 20);
+}
+
+.image-link:hover {
+    text-decoration: underline;
+    color: rgb(111, 78, 55);
+}
+
+.section2 {
+    margin-top: 140px;
+}

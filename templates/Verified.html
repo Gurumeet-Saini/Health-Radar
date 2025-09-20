@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Verify Doctor</title>
+</head>
+<body>
+    <h2>Doctor Verification</h2>
+    <form method="POST">
+        <label for="name">Enter your name:</label><br>
+        <input type="text" name="name" required><br><br>
+        <button type="submit">Verify</button>
+    </form>
+
+    {% with messages = get_flashed_messages() %}
+      {% if messages %}
+        <ul>
+          {% for message in messages %}
+            <li style="color: red;">{{ message }}</li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+    {% endwith %}
+</body>
+</html>

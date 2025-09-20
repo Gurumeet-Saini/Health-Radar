@@ -1,0 +1,95 @@
+body {
+    background-size: 100%;
+    background-color: rgba(198, 198, 198, 0.2);
+}
+
+.introduction {
+    max-width: fit-content;
+    box-sizing: border-box;
+    padding: 0px 100px;
+}
+
+.description {
+    font-size: 60px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(20, 20, 20);
+    margin: 0px;
+}
+
+.mainheading {
+    max-width: fit-content;
+    box-sizing: border-box;
+}
+
+.line {
+    width: 150px; 
+    height: 2px;
+    background-color: rgb(147, 111, 56);
+    margin-left: 270px;
+}
+
+.info {
+    font-size: 22px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(51, 51, 51);
+    line-height: 1.6;
+}
+
+.content {
+    max-width: fit-content;
+    box-sizing: border-box;
+    border-left: 8px solid rgb(147, 111, 56);
+    padding-left: 30px;
+}
+
+.answer {
+    font-size: 22px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-right: 150px;
+    color: rgb(51, 51, 51);
+    line-height: 1.6;
+}
+
+.answer1 {
+    font-size: 22px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-right: 150px;
+    color: rgb(51, 51, 51);
+    line-height: 1.6;
+}
+
+.question {
+    font-size: 28px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    color: rgb(44, 27, 20);
+    margin-bottom: 10px;
+}
+
+.heading {
+    font-size: 28px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    color: rgb(44, 27, 20);
+    margin-bottom: 10px;
+}
+
+.list {
+    font-size: 22px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-right: 150px;
+    color: rgb(51, 51, 51);
+    line-height: 2;
+}
+
+.list1 {
+    font-size: 22px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-right: 150px;
+    color: rgb(51, 51, 51);
+    line-height: 2;
+}
+
+.list li::marker {
+    color: rgb(78, 132, 8);
+}
